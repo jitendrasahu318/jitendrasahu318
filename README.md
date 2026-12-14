@@ -4,7 +4,7 @@
 
 I am an infrastructure and DevOps professional passionate about designing reliable systems, automating operations, and building scalable cloud platforms.
 
-My engineering journey is rooted in telecom infrastructure, Linux administration, networking, system integration, and enterprise deployments. I am continuously expanding my expertise in Cloud Engineering, DevOps, DevSecOps, Infrastructure as Code, and AI-driven automation.
+My engineering journey is rooted in Data center infrastructure, Linux administration, networking, system integration, and enterprise deployments. I am continuously expanding my expertise in Cloud Engineering, DevOps, DevSecOps, Infrastructure as Code, and AI-driven automation.
 
 ---
 
